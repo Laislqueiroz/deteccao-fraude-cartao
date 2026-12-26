@@ -3,8 +3,6 @@
 ## O problema
 ✍️ Este projeto usa machine learning para identificar transações fraudulentas de cartão de crédito, buscando encontrar o máximo de fraudes sem bloquear muitas compras legítimas.
 
-O objetivo é treinar e comparar modelos que reconheçam fraudes em cartão de crédito, um evento raro que exige métricas além da acurácia.
-
 Apenas 0,17% das transações são fraude (492 de 284.807). Um modelo que responde "não é fraude" para tudo teria 99,83% de acurácia e não encontraria nenhuma. Por isso, avaliei recall, precisão e F1 da classe de fraude.
 
 Base de dados (lida direto pelo link): https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
